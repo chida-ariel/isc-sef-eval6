@@ -1,0 +1,29 @@
+#ice{
+    width: 250px;
+    background-size: cover;
+}
+#section2{
+    background-image: url(cookies.jpg);
+    width: 200px;
+    background-size: cover;
+    height: 250px
+}
+#section1{
+    background-image: url(new.jpg);
+    width: 200px;
+    background-size: cover;
+    height: 200px;
+}
+#cage{
+    background-color: dodgerblue;
+}
+.hot{
+    background-color: lightgray;
+}
+.eye{
+    color: rgb(167, 157, 157);
+}
+body{
+    background-image: url(main.jpg);
+    background-size: cover;
+}
